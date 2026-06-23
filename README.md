@@ -45,11 +45,9 @@ Decision Tree Regressor
 ## Deliverables
 
 - AI_ML_Task2_Model_Comparison.ipynb
-- AI_ML_Task2_Report.pdf
+- Maincraft_AI_ML_Task2.pdf
 - model_comparison.csv
 - actual_vs_predicted.png
 - best_house_price_model.pkl
 
-## Report
 
-📄 [View Project Report](Maincraft_AI_ML_Task2.pdf)
