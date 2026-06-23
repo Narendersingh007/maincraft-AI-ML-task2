@@ -41,3 +41,15 @@ Decision Tree Regressor
 - NumPy
 - Scikit-Learn
 - Matplotlib
+
+## Deliverables
+
+- AI_ML_Task2_Model_Comparison.ipynb
+- AI_ML_Task2_Report.pdf
+- model_comparison.csv
+- actual_vs_predicted.png
+- best_house_price_model.pkl
+
+## Report
+
+📄 [View Project Report](AI_ML_Task2_Report.pdf)
