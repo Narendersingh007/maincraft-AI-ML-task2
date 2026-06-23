@@ -26,6 +26,10 @@ California Housing Dataset from Scikit-Learn
 ### Best Model
 Decision Tree Regressor
 
+## Actual vs Predicted House Prices
+
+![Prediction Plot](reports/figures/actual_vs_predicted.png)
+
 ## Outputs
 - Model Comparison Table
 - Actual vs Predicted Visualization
