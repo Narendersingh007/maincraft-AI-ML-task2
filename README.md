@@ -1,18 +1,35 @@
-# House Price Model Comparison
+# House Price Prediction - Model Comparison
 
-Machine Learning project comparing multiple regression algorithms on the California Housing Dataset.
+## Overview
+This project compares multiple regression algorithms on the California Housing Dataset.
 
-## Models
+## Dataset
+California Housing Dataset from Scikit-Learn
+
+## Models Evaluated
 - Linear Regression
 - Ridge Regression
 - Decision Tree Regressor
 
-## Metrics
+## Evaluation Metrics
 - RMSE
 - R² Score
 
-## Dataset
-California Housing Dataset (scikit-learn)
+## Results
+
+| Model | RMSE | R² Score |
+|---------|---------|---------|
+| Linear Regression | 0.745581 | 0.575788 |
+| Ridge Regression | 0.745554 | 0.575819 |
+| Decision Tree | 0.724234 | 0.599732 |
+
+### Best Model
+Decision Tree Regressor
+
+## Outputs
+- Model Comparison Table
+- Actual vs Predicted Visualization
+- Saved Trained Model (.pkl)
 
 ## Tech Stack
 - Python
